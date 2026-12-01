@@ -369,12 +369,11 @@ a {
   color: var(--ink);
   background: var(--paper);
   border: 2px dashed var(--ink);
-  border-radius: 12px 9px 13px 8px;
+  border-radius: 12 px9px 13px 8px;
   font-size: 0.76rem;
-  line-height: 1.25;
+  line-hieght: 1.25;
   font-weight: 900;
-  text-align: center;
-  transform: translateX(-50%) rotate(2deg);
+  transform: rotate(2deg);
 }
 
 .feature-section {
